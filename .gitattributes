@@ -1,0 +1,2 @@
+finds.txt filter=lfs diff=lfs merge=lfs -text
+finds.h filter=lfs diff=lfs merge=lfs -text

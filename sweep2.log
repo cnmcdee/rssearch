@@ -1,0 +1,5 @@
+m=253 done prim=0.66s tries=360 complete=1  (elapsed 29.8s)
+m=254 done prim=0.50s tries=325 complete=1  (elapsed 56.3s)
+m=255 done prim=0.08s tries=52 complete=1  (elapsed 81.9s)
+m=256 done prim=0.66s tries=393 complete=1  (elapsed 112.6s)
+SWEEP DONE lo=253 hi=256 total 112.6s -> bch_direct_m253_256.csv

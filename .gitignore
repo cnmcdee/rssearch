@@ -1,0 +1,11 @@
+# build artifacts
+/rssearch
+/gen_bch
+# backups and staging duplicates (canonical merged files are finds.txt/finds.h)
+/*.bak_phase1
+/*.orig
+/phase1/
+/phase2_m20fill/
+/phase2_m21/
+/phase2_m22/
+/state/
